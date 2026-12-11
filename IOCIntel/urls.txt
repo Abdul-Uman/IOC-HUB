@@ -136,6 +136,8 @@ http://185.215.113.35/d2VxjasuwS/index.php
 http://185.218.87.28
 http://185.221.23.133:443
 http://185.221.23.133:4782
+http://185.242.246.169/b/editor.php
+http://185.242.246.169/dashboard2/recData.php
 http://185.247.224.41:8443
 http://185.62.1.8/mon/mon.zip'
 http://188.127.251.146:8080/sbchost.rar
@@ -200,6 +202,7 @@ http://212.193.30.45/proxies.txt
 http://213.145.86.112/cdn/chunks/polyfill-7e2b.min.js
 http://213.145.86.112/t/pixel.gif
 http://216.158.232.43:12000/sex.sh
+http://216.250.112.100/validation.txt
 http://217.156.50.228:8181/nujbOqrNYyLXXLmOhPpY/PNcWncSY.exe'
 http://217.69.3.218/get_arhive_npm/
 http://217.69.3.218/get_zombi_payload/qQD%2FJoi3WCWSk8ggGHiTdg%3D%3D
@@ -399,6 +402,8 @@ http://6612271478.sbs/google.php
 http://67.215.227.138:3000/nano/ios_script.git
 http://67.217.57.240:666/files/netsh
 http://68.142.129.4:8277/download/c.sh
+http://68.211.161.46/driver.html?off
+http://68.211.161.46/validation.txt
 http://6esygx.space
 http://6zvjeulzaw5c0mv.xyz
 http://7.tcp.ngrok.io:22426
@@ -1189,6 +1194,8 @@ http://gemme-cotti.ru/zibaba.hta
 http://gemwin.ac
 http://gerlace.com/0k2blyny.js
 http://gerlace.com/j0ghlty4.js
+http://gestionmontelavaria2026.online/b/editor.php
+http://gestionmontelavaria2026.online/dashboard2/recData.php
 http://get.storagesync.biz/resources/newspaper/2018/forecast2018
 http://gettranslate.ir:18443/baner?sig=ded8deb7ff580788cc58cbbf5508f3bf&BanerId=347333
 http://geyvklsxge.localto.net:2008
@@ -1581,6 +1588,18 @@ http://nbpn.lastingonlineexperiences.de/nasa.php]
 http://ncduuyese.live
 http://nciyeyrawoe.gu.cc
 http://nebulafield.com:443
+http://negratomasa2026.online/a/teleavisos.txt
+http://negratomasa2026.online/a/telekeylogger.txt
+http://negratomasa2026.online/b/clabes.txt
+http://negratomasa2026.online/b/editor.php
+http://negratomasa2026.online/b/keysnegativas.txt
+http://negratomasa2026.online/b/listadebancos.txt
+http://negratomasa2026.online/b/tarjetas.txt
+http://negratomasa2026.online/b/urlsscams.txt
+http://negratomasa2026.online/dashboard2/avisos2.php
+http://negratomasa2026.online/dashboard2/imagenes.php
+http://negratomasa2026.online/dashboard2/logs.php
+http://negratomasa2026.online/dashboard2/recData.php
 http://neottdesign.com/4b47b643ac
 http://neottdesign.com/85f81154f0
 http://netml.shop/get?q=ivanti
@@ -1669,6 +1688,9 @@ http://panelbalonxfs.xyz/admin/api/api/token
 http://paralegalmustang.icu/script.sh
 http://parky.pics:3989
 http://pastebin.com/raw/swqSMxYs
+http://pay.vip07.site/
+http://pay.vip07.site/#admin
+http://pay.vip07.site/?ref=RPADM7050
 http://pbfenergy.cc/
 http://pbfenergy.cc/.
 http://pch.e-wl.com:9000/hook/pch
@@ -2196,6 +2218,7 @@ http://wln.ink:8791/ws/core
 http://woodena.biz:7821
 http://workeslexamp.com/check/update.ps1
 http://worldfashionbd.net/ftx/
+http://ww.ssinvestigaciones.com/login3.php
 http://www.990match.com/ccp8/
 http://www.billplz.com/bills/6e88393d1b82ede9
 http://www.christmasscheercash.com/?id=5FfbxodhySi_D1TNJ-PpNRzZGFRGN7K_peJxXJjmuIA.&subId=ce474wg53d927Hxxps://go.thepersonalfinanceguide.com/https://webr-db.global.ssl.fastly.net/qi/exc.htmlSender
@@ -2649,6 +2672,7 @@ https://aone-kit.oss-cn-beijing.aliyuncs.com/aone-kit-update/app.asar
 https://aone-kit.oss-cn-beijing.aliyuncs.com/plugins/crypto.js
 https://api-docs.freewheel.tv/advertiser/v2.0/discuss/60a53c1531fb4d001c01435e
 https://api-prod.secboxes.com:443/download
+https://api-v1.getpaperclipp.com/health
 https://api.3n7wj.com
 https://api.clearit.sbs/test
 https://api.clearit.sbs/uploadfiles
@@ -2662,6 +2686,9 @@ https://api.flashstore.sbs/uploadfiles
 https://api.frameworkmetrics.xyz/v1/analytics
 https://api.frameworkmetrics.xyz/v1/electron
 https://api.frameworkmetrics.xyz/v1/swarm/report
+https://api.getpaperclipp.com/feedback
+https://api.getpaperclipp.com/feedback.
+https://api.getpaperclipp.com/health
 https://api.githubcopilot.com
 https://api.hellknight.xyz/js
 https://api.ipapi.is
@@ -3387,6 +3414,7 @@ https://f12--bet.com
 https://faberkit.pt/Backup/
 https://fadoklismokley.com/work/
 https://fadoklismokley.com/work/?counter=0&type=1&guid=3B7FFFF7F331576B6FA3479BDF43&os=6&arch=1&username=JohnDoe&group=2201209746&ver=2.3&up=7&direction=fadoklismokley.com
+https://fakeupdate.net/win10ue
 https://fanonlyatn.xyz
 https://fanonlyatn.xyz/api.php
 https://fanonlyatn.xyz/api_address_match.php
