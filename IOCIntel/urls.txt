@@ -30,10 +30,14 @@ http://124.222.137.114:9999/3yZR31VK
 http://124.222.137.114:9999/api/Info/submit
 http://124.222.137.114:9999/api/updateStatus/v1
 http://129.211.184.149:8443/999b4e8c/public/dnc/a6d28ebe?os=
+http://129.226.91.205:8081
 http://130.12.180.43/files/7924412375/upOSLDn.exe
 http://130.94.30.168:8080
 http://130.94.6.228/update.tar.gz
+http://132.243.175.158:8008/FinalNimAgent.exe
 http://134.0.0.0
+http://134.255.225.217:8082/get/IQUdpHFmpA/tesst.json
+http://134.255.225.217:8082/get/uicaNWXeUJ/netsrv.exe
 http://135.181.123.177/api/service/makelog
 http://135.181.237.59:443
 http://135947.lachinadragon.com/
@@ -63,10 +67,12 @@ http://144.126.140.33:5000
 http://144.172.112.239:4782
 http://144.172.112.50/api/service/makelog
 http://144.172.96.35/api/service/makelog
+http://144.31.6.10:7444
 http://147.124.202.205/api/service/makelog
 http://149.129.37.105:30005
 http://149.154.167.99:443
 http://149.248.11.71/rest/apisession
+http://15.235.234.199:443
 http://151.244.30.176/194ff485-5d31-4a51-912e-b138e98ff750
 http://151.244.30.176/194ff485-5d31-4a51-912e-b138e98ff750.
 http://151.244.30.176:80/505a3c0c-3cf2-4f5d-83b7-f6637ca3209f
@@ -113,6 +119,7 @@ http://172.111.200.133:8090
 http://172.111.200.133:8090/login
 http://172.245.209.133/70/Img_201031.Png
 http://172.245.209.133/70/Weprovideforbesthingstocomebackgoodthings.Hta
+http://172.245.80.44:443
 http://172.245.81.135:10196/Geq5P3aFpaSrK3PZtErNgUsVCfqQ9kZ9/
 http://172.86.113.102/localencode
 http://172.86.126.18:443/update_ms.msi
@@ -128,6 +135,7 @@ http://178.32.30.3:80/kz10n2f9d5c4pkz10n2f9s2vhkz10n2f9/rrvvPu2KXdqEbDpJQ33/
 http://178.92.162.38:443
 http://179.43.189.122/dl/pb_182930.sh
 http://181.231.253.69:4444
+http://182.255.88.100/install-1.bat
 http://185.106.102.70:8080/HK5PpjU6I9ug0zmNZqAFdIPa9wayXl2RZ
 http://185.118.164.195/c
 http://185.158.113.114:5000/affiliate/builder.
@@ -185,6 +193,8 @@ http://1stpubs.com/set.exe
 http://1stpubs.com/taskhs.exe
 http://1stpubs.com/tasks.exe
 http://1x0.is/ws
+http://2.57.122.129:9099/inst
+http://2.57.122.129:9099/inst787795.hta
 http://2.59.133.147:31338/ins.txt
 http://2.59.133.147:31338/sm.json
 http://200.107.207.15/37:
@@ -246,9 +256,13 @@ http://38.165.44.205/k
 http://38.180.83.166/6CDF0FC26CDF0FC2
 http://38.207.178.192:50813/EasyConnectUpdata_Log.txt
 http://38.207.178.192:50813/MySQL_LOG.txt
+http://38.242.137.130:7000/get/J4I2BWp1pD/netsrv.exe
 http://38.255.43.60:8081////clients/payloads/kxe.py'
 http://38.255.43.60:8081////clients/stagers/kxe.py'
+http://38.33.137.165:21053
+http://38.33.137.165:30858/Wmdrb
 http://38.45.65.159:2034
+http://38.76.210.37:4434
 http://39.108.226.196:8801
 http://39.96.8.180:9008/ssc/rprt/bug
 http://39.97.229.220:8006/httd
@@ -328,11 +342,13 @@ http://45.159.248.110/payload/xyz2
 http://45.194.90.57:38472/.sys_update
 http://45.203.220.0
 http://45.207.216.55:8084/slt
+http://45.248.9.172:8518
 http://45.32.144.255/update/update.exe
 http://45.32.144.255/update/update.exe.
 http://45.32.158.54/5e51aff54626ef7f/x86_64
 http://45.32.187.213:4455
 http://45.32.187.213:8091
+http://45.39.198.18:8081/install.ps1'
 http://45.74.4.179:3000/
 http://45.74.4.179:8080/admin/
 http://45.74.4.179:8090/
@@ -836,6 +852,8 @@ http://bknqsercise.com/bomla
 http://black.hologramm.us/
 http://blackhatusa.com/mr.exe
 http://block.a-1-a1a.shop/drive.mp3
+http://blog.tibetanmonasteries.com/?_=21763
+http://blog.tibetanmonasteries.com:443
 http://bloomwpp.info/JRC89.xn--kut;-ib7a
 http://bloomwpp.info/KM9XFY.xn--kut;curl-fq3d
 http://bloomwpp.info/WTBXX46.xn--kut;$j=$env:tmp-0y9h
@@ -905,6 +923,8 @@ http://cdn-cookie.com/recorder.js
 http://cdn-static.okendo.io/reviews-widget-plus/js/okendo-reviews.js
 http://cdn.data-2920.com/app.vue.js
 http://cdn.erpsaz.com/admin.php
+http://cdn.jazenetworks.com/Application
+http://cdn.jazenetworks.com/Billing
 http://cdn.jsdelivr.vip/jquery.min-3.7.0.js
 http://cdn.uacounter.com
 http://cdn.uacounter.com/stat.html
@@ -1127,6 +1147,7 @@ http://ext-styles.jeetbot.cc/api/v1/proxies
 http://extstb.anyevonline.com:8000
 http://ezQrvkFgEJWCTDNc.pNuiSCKMhwAgZvdyjrlBEFT.softwarE/111111?sub=d
 http://ezc5510min.temp.swtest.ru
+http://faceit.verify-dota2.com/
 http://faeytrdeaw.gu.cc
 http://fanonlyatn.xyz/files/
 http://fastdownloads.live/dl/putty.exe
@@ -1654,6 +1675,7 @@ http://ommid.e-wl.com:9000/hook/ommid
 http://onedrive.azure-app.store/ws
 http://onedrivedownload.zoholandingpage.com/my-workspace/DownloadedOneDrive
 http://onthegotree.site/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
+http://oorja.bsnl.in/tmp/Billing
 http://openai-pidor-with-ai.com:6343
 http://openpediatrics.site/S/main.html
 http://openshield.canatrace.com/download-free-can/
@@ -1960,6 +1982,7 @@ http://svuatwea.love
 http://swjxev2rvxfivi2wvkxre5vaxkjeepxzxva4u4ydm2qbkbakh6wnyead.onion/core/repla.php
 http://syfiaydytea.live
 http://sysop.link:555
+http://system.web/machineKey'
 http://szjlearn.com:443
 http://t.m-kosche.com:443
 http://t7c.icu
@@ -2417,6 +2440,8 @@ https://164.68.107.165/api/v10
 https://164.68.107.165/api/v12
 https://166.0.132.237:7044/rcv/
 https://178.16.53.236:6343/gateway/pqnrojhl.adc7k
+https://179.43.175.22
+https://179.43.175.22/dl/credscan6.ps1
 https://185.126.255.132/requestor.php
 https://185.99.2.196/api/v12
 https://194.213.18.133.sslip.io:23088/app/js/jquery.min.js
@@ -2879,6 +2904,7 @@ https://blackhatusa.com/update.exe
 https://blackice.sol-domain.org
 https://blestorians.cfd
 https://block-digital.online/drivers/cam_driver
+https://blog.tibetanmonasteries.com:443
 https://bloomwpp.info/DubjW967VGHD3ykdnhkdhn/dsdcrjhdeenidufoft.py
 https://bloomwpp.info/hjdfyebvghu.pyc
 https://bloomwpp.info/hjopjhfgda.ps1
@@ -2947,6 +2973,7 @@ https://bucket.service.generate.110.nz/2025-12-19/7d1d49a8d8c1fa7b4b743ed551fa33
 https://bucket.service.generate.110.nz/2025-12-19/7d1d49a8d8c1fa7b4b743ed551fa338c112268e1/module.so
 https://bucket.service.generate.110.nz/2025-12-19/7d1d49a8d8c1fa7b4b743ed551fa338c112268e1/udev.rules
 https://bucket.service.generate.110.nz/udev.sh
+https://bugerror.info
 https://buildacampervan.com/
 https://buildthenations.info/PKCERT/pkcert.html
 https://buka.clayrat.top/login
@@ -3006,6 +3033,8 @@ https://cc.xn--80aaae9btead2a.xn--p1ai/
 https://ccjc.pt/info/
 https://cdn-1415.brightcanvas.digital/fo0suc2ki2.rtf
 https://cdn.cloudfront-js.com:8443/u
+https://cdn.cloudshare.sbs/?dsfds=15559
+https://cdn.cloudshare.sbs/cdn/adjust_static_windows.js
 https://cdn.discordapp.com/attachments/1395171942494896190/1413957011837816915/VrchatPlugin.rar?ex=68bdd195&is=68bc8015&hm=b9f359a7f75b84d1b860d2aa4dd92f8adad3a2feef5d82832f49d664a256ff7b&
 https://cdn.eideasrl.it/Notice%20of%20Alleged%20Violation%20of%20Intellectual%20Property%20Rights_1770380091603.zip
 https://cdn.gsocket.io/bin/gs-netcat_mini-linux-aarch64
@@ -3233,6 +3262,7 @@ https://dns-providersa2.com/check
 https://dns-providersa2.com/upload
 https://dobeqnesmot.cc/gate
 https://doc-sign.docsfinder.org/Bin/IRScasedocs5Nhd8fMGaUr0Ts1o6qlE.Client.exe?h=wise.access.ly&p=8041&k=ENCODE&s=7b6d96a8-dcac-4f65-aaec-6e3d4b1ed22f&i=Untitled%20Session&e=Support&y=Guest&r=
+https://doca.gov.in/Reimbursement%20Plan.zip
 https://doce-88.com
 https://doceditor.in
 https://doceditorinc.com
@@ -3412,6 +3442,15 @@ https://ezstat.ru/kissmyass.gif
 https://ezstat.ru/txttx.txt
 https://f12--bet.com
 https://faberkit.pt/Backup/
+https://faceit-anti-cheat.com/antidot.ps1
+https://faceit-anti-cheat.com/faceit.ps1
+https://faceit-anti-cheat.com/install.ps1
+https://faceit-hubs.com
+https://faceitdota2verify.com
+https://faceitdota2verify.com/now
+https://facepunchclantable.com/04e673fdd
+https://facepunchclantable.com/7427dfcb78cde9bc7
+https://facepunchclantable.com/db0ea
 https://fadoklismokley.com/work/
 https://fadoklismokley.com/work/?counter=0&type=1&guid=3B7FFFF7F331576B6FA3479BDF43&os=6&arch=1&username=JohnDoe&group=2201209746&ver=2.3&up=7&direction=fadoklismokley.com
 https://fakeupdate.net/win10ue
@@ -3430,6 +3469,7 @@ https://fatnaoacnsoxzssa.web.app/nyrsjhrgsdvxzzx/themes/708d225d4341531601697810
 https://fatnaoacnsoxzssa.web.app/nyrsjhrgsdvxzzx/themes/css/2a4e8eea72f5947287e793a9b9355d9fnbr1657558944.css
 https://fatnaoacnsoxzssa.web.app/nyrsjhrgsdvxzzx/themes/css/435d220bee10a57b635805e70b50fd90nbr1657558944.css
 https://fb88s.icu/uu/tt.js
+https://fddddee32.com
 https://fedor.clayratnik.top/login
 https://felixfuturenext.com/Epistemological/
 https://fgwhjmdaurspxvznk.hutspotmaken.eu/B4fWRuA
@@ -3638,6 +3678,7 @@ https://hotporntv.net/
 https://householdwares.co/5a950b8b12
 https://householdwares.co/be692d2d96
 https://howto-tar-naturals-coordination.trycloudflare.com
+https://hr.aiimsraipur.edu.in/Information%20on%20the%20deceased.tar.gz
 https://hrs2y15sungu.com/d&pushd
 https://hs8.krakenfiles.com/uploads/15-02-2026/JCaF7rrPQm/image.png.
 https://hsauyeet.live
@@ -3847,6 +3888,7 @@ https://lo1yaizaeghaevarood1ahtaichootaz.nofrillsdns.com/$
 https://lo1yaizaeghaevarood1ahtaichootaz.nofrillsdns.com/update
 https://load.erasecloud.n-e.kr/login.php
 https://load.serverpit.com/fwrite.php
+https://localaiphotoshop.com/files/rns.exe
 https://logger.powerium.net/register_event?user=dbdt&user_id=test2&bundle=&domain=&user_sha1=&exc=&name=test2&bt=&ai=&referer=&devicemodel=
 https://login.yhoodgc.top/
 https://loginonlineapp.com/admin/public/link?q=
@@ -3907,6 +3949,7 @@ https://mconnectsz.nsocumentzs.com/Bin/ZOOM.ClientSetup.exe?e=Access&y=Guest
 https://mdsspares.co.za/ftx/
 https://meal-formula.com/
 https://mechiraz.com/cart/checkout/files/update_info.aspx
+https://media.kasperskydaily.com/wp-content/uploads/sites/92/2024/04/10052437/k_Next_RGB_black_icon.png
 https://medicit-y.ch/
 https://mediostresbarbas.com.ar/php_scrip/banahosting/index.php
 https://meet.ell-safe.online/invitation-fgh-rewk-evg
@@ -4018,6 +4061,7 @@ https://navalinfo.org/c1/512deef6-48c2-478c-8a3d-8fca604889f9
 https://nb-download.com/installer/setup.exe
 https://nbdownload.space/setup.exe
 https://nctravelme.net/c0ca9b0c79
+https://near-copper-alligator.myfilebase.com/ipfs/QmPkifwT7mQMdgm7Cs8ppLyMAb15XMcvVU5qfhfT8B2YUW
 https://neihite.cc/gate
 https://neltron-geltron.shop/e396586b99ee49d19cc3.php
 https://neottdesign.com/47ed07b1c3/
@@ -4173,6 +4217,7 @@ https://panalobet.ph/wp-content/themes/twentytwenty/assets/fonts/chromer.txt
 https://panalobet.ph/wp-content/themes/twentytwenty/assets/images/finderv2.jpg
 https://panalobet.ph/wp-content/upgrade/zsh.txt
 https://panalobet.ph/wp-content/upgrade/zsh.txt.
+https://panel.fefea22134.net
 https://partnerls.pl/wp-content/themes/public/index.php
 https://pasha.claybaster.top/login
 https://pasha.claydc.top/login
@@ -4307,6 +4352,7 @@ https://quitethepastry.ru
 https://r34porn.net/
 https://raiugarts.com/mail/
 https://rajwap.biz
+https://randompanelinfo.online/openid/loginform
 https://rapids-lil-lending-charleston.trycloudflare.com
 https://rarer.top
 https://rathat.me/app-release-rat-hat-live.apk
@@ -4422,6 +4468,7 @@ https://seek.searchthatweb.com?PCSF=true&q=
 https://send-usdt-09-admin.netlify.app
 https://sentinelonepro.com:443
 https://sercicio.paypl.studiolegaleflm.it/ppl-it/mark.php
+https://sergifdhs.com
 https://serpromedic.com/ftx/
 https://serverseistemasatu.com/data.php?recebe
 https://service-interbancaire.page.dev
@@ -4710,6 +4757,7 @@ https://uasputnik.com/elita.msi`
 https://uasputnik.com/sputnik.html
 https://uggsbootsoutletonlines.us/zu86cmz
 https://ukankingwithea.com
+https://un.info.np/users/app_protected_files/af8edbbd-f352-4266-b02d-8c58c5c2206b/profile/20261294730111.aspx'
 https://unica.md/
 https://unitedkrew.com/dh7my83
 https://unitedkrew.com/zcwr5uu
