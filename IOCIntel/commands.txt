@@ -1,3 +1,6 @@
+%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup\MicrosoftEdgeUpdate.cmd
+%ProgramData%\MinerMonitor\
+%ProgramData%\OneDriveSyncCore\
 009aa7db2e6cd294da1dac8df66fb1d880d6bf93
 02b6f3d227ea654fa34089abc57293434ba40720
 03a8b9f9ccf65cf7330f7fddb8c9084e2b783be7

@@ -39,6 +39,8 @@ http://129.226.91.205:8081
 http://130.12.180.43/files/7924412375/upOSLDn.exe
 http://130.94.30.168:8080
 http://130.94.6.228/update.tar.gz
+http://130.94.92.168/test.txt
+http://130.94.92.168:18080/GodPotato-NET4.exe
 http://132.243.175.158:8008/FinalNimAgent.exe
 http://134.0.0.0
 http://134.122.189.6:28238/agent_windows.exe
@@ -76,6 +78,7 @@ http://144.126.140.33:5000
 http://144.172.112.239:4782
 http://144.172.112.50/api/service/makelog
 http://144.172.96.35/api/service/makelog
+http://144.208.127.163:58129/85/sspicli.dll
 http://144.31.6.10:7444
 http://144.31.6.10:7444/api/v1/data|Information
 http://147.124.202.205/api/service/makelog
@@ -160,6 +163,7 @@ http://185.247.224.41:8443
 http://185.62.1.8/mon/mon.zip'
 http://188.127.251.146:8080/sbchost.rar
 http://188.127.251.146:8080/sxbchost.exe
+http://188.166.79.240/admin.png
 http://192-3-27-141.host.colocrossing.com:8087
 http://192.153.57.9/private/svchost.exe
 http://192.159.99.83/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
@@ -195,6 +199,7 @@ http://196.251.100.191/no_killer/Exodus.arm4
 http://196.251.100.191/no_killer/Exodus.x86
 http://196.251.100.191/no_killer/Exodus.x86_64
 http://198.12.83.75/98/img_194618.png
+http://198.211.104.54/data.js
 http://199.231.70.175:443/update.aspx
 http://199.91.220.129:28471/worker-health
 http://1downloadss0ftware.xyz/gogo/gotb/
@@ -375,6 +380,7 @@ http://45.76.155.14/vim
 http://45.76.155.202/update/update.exe
 http://45.76.155.202/update/update.exe.
 http://45.77.31.210/users/admin
+http://45.86.68.64/1.ps1
 http://45.89.53.54
 http://45.90.13.210:443
 http://45.92.111.116:8443
@@ -643,6 +649,7 @@ http://98a.online
 http://98a.online/group.html
 http://9990as7tle.com/DTDs/PropertyList-1.0.dtd
 http://9de1.com/1/
+http://ASP.NET/IIS
 http://Chujwdupepolicji123-40502.portmap.host:40502
 http://Commbank.detailsconfirm.in/204/js/main2.js
 http://D3f4.com.hk/OfJ3qDlVoGBRGjYK/conf.php
@@ -687,6 +694,7 @@ http://afxxwd.ddns.net:7070
 http://agenticsora.com/curl/
 http://agenticsora.com/dynamic?txd=
 http://agenticsora.com/gate?buildtxd=
+http://aghvsjoomolwovvuhaqeeqj2hstdodgefrzncijqqsodwy73ian6a3yd.onion:9000
 http://agilebiz.net/
 http://ai-like.net/95126aeb-4120-56b1-8c9e-63fdf0c0b6f9
 http://ai-scorepredict.com
@@ -862,6 +870,7 @@ http://bestcryptocurrency.top/details/group.html
 http://bestnews4u.com/bs/fl6c844fb620.txt
 http://bet247.ac
 http://betiv.fun/7456f63a46cc318334a70159aa3c4291.txt
+http://betterofhealth.com:443/api/v3/information/geoip
 http://biesmanscars.biz:4484
 http://biesmanscars.biz:4489
 http://bigfile.jaycloudlab.com/download.php?id=745896
@@ -999,6 +1008,7 @@ http://cloudjah.com/77_1.exe
 http://cms.balochistanpolice.gov.pk/client%20scripts/
 http://cms.balochistanpolice.gov.pk/client%20scripts/cms_plugin.exe
 http://cobyrose.com/tmp/
+http://code.deaisolutions.org/test-smart-contract
 http://code.jquecy.com/jquery.min-3.6.8.js
 http://codegiant.io/dd/dd/dd.git/download/main/middleware.ts
 http://codon.vn/ext/xmshield.json
@@ -1225,6 +1235,7 @@ http://ftp.vietnam852.com:88/test/sihost.exe
 http://ftp.vietnam852.com:88/test/winlogon.exe
 http://fuaytrwese.love
 http://fullgasesspa.cl/tet/download.php
+http://fundline.vu/LLM/
 http://fxrhcnfwxes90q.xyz
 http://fxrhcnfwxes90q.xyz/group.html
 http://fy9o.hover92.cc/signin
@@ -1973,6 +1984,8 @@ http://snvipvn.com/v0rc/
 http://so5083.tubeluck.com
 http://so5083.tubeluck.com/static/goindex/group.html
 http://socom-game.com:5500
+http://softify.lat/u/8ecec3ba
+http://softify.space/u/8ecec3ba
 http://softwares.dailydownloads.net/products/microsoft/office/product-key/DB2F.activation.key
 http://solanges.info/tmp/
 http://solpru.com/process/docusign.html
@@ -1985,6 +1998,7 @@ http://spasopro.at/Lsge63sd3/index.php
 http://spin7.icu
 http://spin7.icu/group.html
 http://spogear.click:3546
+http://spoo.me/nVDNNq
 http://squatje.su/asdasd
 http://squeaue.su/qwe
 http://srl.newsdeef.eu:59999
@@ -2399,6 +2413,7 @@ http://www.xn--90aguaqgfu.xn--p1ai
 http://www.yonelco.com/icon.png
 http://www.zohoapis.com/workdrive/api/v1/files
 http://wylderhotels.sparkaxis.org/personaljflannigan/
+http://x.trustx.cc/iispost.php
 http://x0.at/qOfN.msi
 http://x2664.com/x2664.mp4
 http://x2664.com/x2664.mp4Type:
@@ -2470,6 +2485,7 @@ https://0xrpc.io/sep
 https://1.116.130.98:91
 https://107.155.137.18/api/v150
 https://107.155.137.18/api/v152
+https://113.20.3.196/api/agent/bundle
 https://136.0.141.138:8406/rcv/
 https://136.0.141.41:9580/rcv/
 https://139.180.139.209/prod-api/system/confData/getUserConfByKey/
@@ -2835,6 +2851,9 @@ https://apprater.net/
 https://appstoreios.com/DjZH?key=646556306F6Q465O313L737N3332939Y353I830F31
 https://appview.imagetemplate.com/babymetalsave_icon
 https://appview.imagetemplate.com/gateless_icon
+https://apriloil-ci.com/r/dayz-cheat
+https://apriloil-ci.com/r/monster-hunter-wilds-trainer
+https://apriloil-ci.com/r/tiny-rogues-mod-x64
 https://aptabase.fud2026.xyz:8443/api/v0/event
 https://aradax.ir/
 https://arianeconseil.online/wp-includes/sitemaps/html/
@@ -2951,6 +2970,7 @@ https://blackhatusa.com/update.exe
 https://blackice.sol-domain.org
 https://blestorians.cfd
 https://block-digital.online/drivers/cam_driver
+https://blog.terrasphere.com.ng/r/valorant-colorbot
 https://blog.tibetanmonasteries.com:443
 https://bloomwpp.info/DubjW967VGHD3ykdnhkdhn/dsdcrjhdeenidufoft.py
 https://bloomwpp.info/hjdfyebvghu.pyc
@@ -3151,6 +3171,8 @@ https://cld.pt/dl/download/0f58f6f3-e3bb-4cbd-a4fb-d9ddfd4e56bf/sapotransfer-640
 https://cld.pt/dl/download/ac23c304-aa9d-4d27-a845-272ec4de533d/sapotransfer-640a60194938b1/tadeu.ps1?download=true
 https://cleverclassroom.com.au/ftx/
 https://clientlogin.blitzcapital.net/
+https://climodo.com/r/ltx-2-3-portable
+https://climodo.com/r/pubg-cheat
 https://clo4shara.xyz/11z77u3.php
 https://cloud-server.store/update
 https://cloud-verificate.com/NodeServer-Setup-Full.msi
@@ -3164,6 +3186,8 @@ https://cloudcraftshub.com/api
 https://cloudflare.carriernetworks.top/?sharingcenterDelivery_Unboxing_Verification.MP4
 https://cloudflare.report/forever/e/
 https://cloudmeri.com/comm.php
+https://cloudredirect.online/debug_info?i=78XX&a='
+https://cloudredirect.online/get_verify?i=78XX&a='
 https://cloudservicebase.ddns.net/update/CVE-2026-44747_patch.dat
 https://cloudservicebase.ddns.net/update/CVE-2026-44747_patch.dat'
 https://cloudvault-app.com/api/upload
@@ -3284,6 +3308,8 @@ https://deepseek.niestools.com/v1
 https://deepveindrilling.com/?s=49b7ca5f&fp=
 https://deepveindrilling.com/?s=d35c5031
 https://defenceprodindia.site/server.php?file=Reader_en_install
+https://delmarimport.com.py/r/nvidia-profile-inspector-pro-v2
+https://denspaulelectric.com/r/heroes-might-trainer
 https://desisexy.org/
 https://deutz-diagnose.de/Update-Server/Deutz/scripts/GetContentListWildcard.php
 https://deutz-diagnose.de/Update-Server/Deutz/scripts/GetContentListWildcard.php.
@@ -3310,6 +3336,7 @@ https://displayresearchinc.org/v2tm6k2
 https://displayresearchinc.org/xaexe2w
 https://displayresearchinc.org/zfq5kiv
 https://displayresearchinc.org/zwps5c3
+https://dist-cdn.net/8ecec3ba
 https://dmca-wipo.com/nauh
 https://dnfyb.vip/
 https://dnow.top
@@ -3569,6 +3596,7 @@ https://fofoapi.com/api/v1/search/all
 https://foguetenorte.com.br/ftx/
 https://fonts.chrorne.com/dist/js/12.qgfvjzvs.chunk.js
 https://fonts.chrorne.com/dist/js/12.qgfvjzvs.chunk.xn--js-02t
+https://fonttimecloud.com/open-lounge/autumn-horn
 https://forest-offensive-height-letters.trycloudflare.com/12341234
 https://fotbalovavidea.cz/
 https://fp-news.co.kr/shop/cart
@@ -3602,8 +3630,16 @@ https://gelya.clayfenrirhuy.top/login
 https://geminicli.com/
 https://geo.estimator-undermostshelving.in.net/dc06681a3f4e
 https://geo.estimator-undermostshelving.in.net/jquery.min.js
+https://geoergasia.gr/install/dead-by-daylight-unlocker.ps1
+https://geoergasia.gr/r/dead-by-daylight-unlocker
+https://geoergasia.gr/r/dead-by-daylight-unlocker?f=1|powershell
+https://geoergasia.gr/r/dead-by-daylight-unlocker|iex
+https://geoergasia.gr/r/fisch-script
+https://geoergasia.gr/r/pubg-cheat
 https://gerlace.com/0k2blyny.js
 https://gerlace.com/j0ghlty4.js
+https://get.cuponcodes.org/mac
+https://get.cuponcodes.org/win
 https://get.usermanualsonline.com/viewmanual.exe
 https://getallmanuals.com/GetAllManuals.exe
 https://getmanualviewer.com/getmanualviewer.exe
@@ -3624,6 +3660,7 @@ https://ginten555333.com/Libraries/UnZipV2
 https://ginten555333.com/Libraries/VahGG.html
 https://ginten555333.com/LibraryInstalling/PyCharm
 https://git-tanstack.com/transformers.pyz
+https://gitapp.click/app/
 https://gitea.redacted.com.ar/api/v1/metrics?k=[auth
 https://gitelman.clayratnik.top/login
 https://github.cloudplatform-single-spa.io/platform/svp-baas.git
@@ -3799,6 +3836,9 @@ https://insightjs.com/l.js?f=vue
 https://install.app-distribution.net/setup/
 https://insureongo.net/ftx/
 https://intgflow.mypi.co/accept/docusign/Windows/utility.php
+https://inventory.helynhillinteriors.com/r/blue-lock-rivals-script
+https://inventory.helynhillinteriors.com/r/brookhaven-script
+https://inventory.helynhillinteriors.com/r/five-nights-at-trainer-v3
 https://investors.pbfenergy.com/
 https://invite.urmenu.ir/docusign/Windows/utility.php
 https://ios.teegrom.top/tuiliu/group.html
@@ -3838,6 +3878,7 @@ https://javclips.mobi/
 https://jcibj.com/pcl.php
 https://jimmy.clayratnik.top/login
 https://jjf.life/OpenSSL/ZoomClientSetup.exe
+https://jkhealth.in/r/shift-at-midnight-mod
 https://jmcov.gov.py/cxv.exe
 https://jnsi.xyz
 https://jnsi.xyz/IT/
@@ -4448,6 +4489,8 @@ https://riba.claysrat.top/login
 https://ricardoborgeshipnoterapia.com.br/ftx/
 https://right-end.com/ftx/
 https://ritzobet.org/
+https://rivasco-traiteur.com/r/fake-sick-script-portable
+https://rivasco-traiteur.com/r/gzdoom-trainer
 https://riverlino.com/U.GRE';$j=$env:TEMP+'\1.ps1';
 https://rizabproducts.com/ftx/
 https://rizza.clayhusas.sbs/login
@@ -4583,6 +4626,7 @@ https://so5083.tubeluck.com/static/goindex/group.html
 https://socialmediamarketingall.com/ftx/
 https://socifiapp.com
 https://socifiapp.com/api/reports/upload
+https://softify.lat/u/8ecec3ba
 https://softwares.dailydownloads.net/products/microsoft/office/product-key/DB2F.activation.key
 https://solana-rpc.publicnode.com
 https://solidegypt.net/
@@ -4752,6 +4796,7 @@ https://tg4service.com:443
 https://th.gtwql.com/1018.php?domain=%s\u0026path=%s
 https://thamizhnadu.com/ftx/
 https://thea.gruposhac.space/0out0408
+https://theabctribe.com/r/pacific-drive-trainer
 https://thebeholder-proxy.deno.dev/
 https://theinvitationestateco.vu/EdesktopInvite/RsvpNow/invitedetails.php
 https://themasterscraft.com/
@@ -4830,6 +4875,7 @@ https://update-check.com/m/7d8df27d95d9
 https://update.cdnlinks.org/ReportPDFReader.exe
 https://update.ecols.ru:8443/jquery-3.3.1.slim.min.js
 https://updates.dailydownloads.net/docs/microsoft/office/Office_Activation_Manual_DB2F.pdf
+https://updpkg.net/8ecec3ba
 https://upfiles.top
 https://upstar.pics/a/08/150822/up/up
 https://urgent-update.cloud/uploadfiles
@@ -5067,6 +5113,7 @@ https://www.jupiterlauncher.com/
 https://www.jupiterlauncher.com/api/v1/fleet.repo.game.RepoSVC/GetVersion
 https://www.keep-porn.com/
 https://www.ksog.org/insert_file/handle.php
+https://www.leadgg.com/&os=Mac
 https://www.letsdiskuss.com/user/dhuahsd12d2752
 https://www.linkedin.com/in/jackson-kidd-1680b2339/
 https://www.lovestu.com/
