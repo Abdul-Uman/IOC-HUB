@@ -591,6 +591,7 @@ http://89.31.121.101:443/imfsbDll.dll
 http://89.31.121.101:443/imfsbSvc.exe
 http://89.34.90.111/tzast.mp4Type:
 http://89.36.224.5/troubleshoot/mac/install.sh
+http://8df9.cc/api
 http://8fn4957c5g986jp.xyz
 http://8xzlyusic3.localto.net:8933
 http://9.tcp.ngrok.io:23955
@@ -678,6 +679,8 @@ http://a111.life/guard.html
 http://aab.sportsontheweb.net/x.php
 http://ab.goldsdk.com/loadon
 http://abramge.com.br/drive/itpresented//
+http://ac.applecache.top/logs
+http://ac.applecache.top/stats
 http://account.romnor.ca/go
 http://accurasofthire.com/notification-settings-win?download=1
 http://actedsda.cfd/assets/ACTED
@@ -806,6 +809,7 @@ http://app.proficiencycert.com/toolCamV8/drvMac-cb5h.patch
 http://app.zynoracreative.com/updrv8/drv-Arm64.patch
 http://app.zynoracreative.com/updrv8/drv-Intel.patch
 http://app.zynoracreative.com/updrv8/drvMac-as7t.patch
+http://apple-dns-relay.com/vs/760e277f-a8b3-45e4-95b5-faef86b79997/collect
 http://appmetrices.uota.club:2095
 http://appmetrices.uota.xyz:2095
 http://approvalrequest-api.com
@@ -855,6 +859,11 @@ http://b27.icu/feeee5ddaf2659ba86423519b13de879f59b326d.js
 http://b27.icu/group.html
 http://b38w09ecdejfqsf.xyz
 http://b3d0.com/1/
+http://b5ido-8qg3j96fsd1.lol/lp-ds/cmd
+http://b5ido-8qg3j96fsd1.lol/lp-ds/cmd_result
+http://b5ido-8qg3j96fsd1.lol/lp-ds/upload
+http://b5ido-8qg3j96fsd1.lol/lp/api/ip-sync
+http://b5ido-8qg3j96fsd1.lol/lp/api/track
 http://backbonedvariety.skin/ae-inst.
 http://backbou.biz:5902
 http://backend.thedolphinx.top:8443
@@ -905,9 +914,21 @@ http://bluegraintours.com
 http://bluescry.com/01f96fd710e905ca2326.php
 http://bmw.bestipip.com:16000
 http://bode.theender.net:42169?key=f91b909f43829f8b20732b3bcf80cbc4bb078dd47b41638379a078e35984c9a4
+http://bodpp.com/api/device/register
+http://bodpp.com/api/gs_state
+http://bodpp.com/api/ip-sync/sync
+http://bodpp.com/api/log
+http://bodpp.com/api/pe_ok
+http://bodpp.com/api/track
+http://bodpp.com/beacon
+http://bodpp.com/result
+http://bodpp.com/stats
+http://bodpp.com/war
 http://boiksal.com/upd
 http://boiksal.com/upd.
 http://borscer.biz:9592
+http://bqcrmx.cc/beacon
+http://bqcrmx.cc/result
 http://bqknsieasrs.com/loggqibkng
 http://bridge.tree-sock-rain.today/
 http://briefing.romnor.ca/go
@@ -929,6 +950,10 @@ http://butanse.shop/
 http://byliljedahl.com/8anf
 http://byliljedahl.com/lv6q
 http://bytes.microstorage.shop/
+http://c.0tx.bar/api/coruna-ip
+http://c.0tx.bar/coruna-loot
+http://c2.0tx.bar/logs
+http://c2.0tx.bar/stats
 http://caapman.me/9l56j7cg.js
 http://caapman.me/api/v1/session
 http://caapman.me/api/v1/status
@@ -968,6 +993,8 @@ http://cdn-static.okendo.io/reviews-widget-plus/js/okendo-reviews.js
 http://cdn.ai4education.me/4O43etfejy/app_windows_amd64.exe
 http://cdn.data-2920.com/app.vue.js
 http://cdn.erpsaz.com/admin.php
+http://cdn.ipsadminfastcloud.homes/api
+http://cdn.ipsadminfastcloud.homes/api/ip-sync/sync
 http://cdn.jazenetworks.com/Application
 http://cdn.jazenetworks.com/Billing
 http://cdn.jsdelivr.vip/jquery.min-3.7.0.js
@@ -978,8 +1005,12 @@ http://cdns3.51quickfox.cn/2025090411/update.zip
 http://cdns3.51quickfox.cn/script/firebase-analytics-compat.js
 http://cdns3.51quickfox.cn/script/firebase-app-compat.js
 http://cdntestconnect.com/ed54b97a570943999715.php
+http://cedarwick.top/api/ip-sync/sync
 http://centrogauchodabahia123.com/altor/installer.msi
+http://cert.subject.cn//
 http://cgky6bn6ux5wvlybtmm3z255igt52ljml2ngnc5qp3cnw5jlglamisad.onion/route.php
+http://cgmzj.icu/beacon
+http://cgmzj.icu/result
 http://chalx.live:5902
 http://changeducation.net:4401
 http://check.nid-log.com/api'
@@ -1138,6 +1169,8 @@ http://durakdisplay.com/7664453fe5
 http://dvacontabil.com/di/flc2bf0028dc.txt
 http://dwvttcfp.nowfromhome.com/?ublib=
 http://dywwl.vip/
+http://dziro.icu/beacon
+http://dziro.icu/result
 http://e-bonds.ru/tmp/
 http://e.overallwobbly.ru/era-stc
 http://eazysitebuilder.com:4889
@@ -1156,6 +1189,9 @@ http://elementsplugin.duckdns.org:49153
 http://elxxvvx.xyz/f
 http://elxxvvx.xyz/f'
 http://emec.su/bg.rtf
+http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/
+http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/?page=$pg
+http://emprdrcfhpvym7uwqvxky6ympquibzxfxuor6qeexk7lz3sxz5t2ubqd.onion/client
 http://emprotel.net.bo/updserc.zip
 http://endpoint-api-v1.com/d/f1b24e/download
 http://enhanced.jeetbot.cc/set-token
@@ -1319,6 +1355,8 @@ http://grupoathos.com/jm/fl60e12b8178.txt
 http://grupocapp.com/sharedDir
 http://gsbauwu1hsa.legalaro.com/nmasn/
 http://guest03442-booking.com/17149438
+http://gukur.icu/beacon
+http://gukur.icu/result
 http://gunbet.ac
 http://gw.netnut.net:9595
 http://gwadarport.ddns.net:9090
@@ -1372,6 +1410,8 @@ http://human-verify.shop/xfiles/verify.mp4
 http://humansbad2026.com/track.php?d=
 http://hur.bweqlkjr.shop/1a.m4a
 http://hur.bweqlkjr.shop/m41.mp4
+http://hvrjp.icu/beacon
+http://hvrjp.icu/result
 http://hxa-93-187-56-19.nistpyzlfeyzcyrsimcx814h1j59iqxo1.oast.fun/`whoami
 http://i.binaner.com
 http://i.binaner.com/group.html
@@ -1427,6 +1467,7 @@ http://ip.inovanet.pt/systemprofile.zip
 http://ipelc.gob.bo/boots_store/
 http://iphonex.mjdqw.cn
 http://iphonex.mjdqw.cn/tuiliu/group.html
+http://ipv6s.icu/api/ip-sync/sync
 http://iqos-one.com/gf2n/
 http://ispolic.com:9999/access
 http://items.kycc-camera.shop/
@@ -1510,6 +1551,7 @@ http://kupaoquan.com
 http://kupaoquan.com/files/update-web-kupaoquan.com.ps1.
 http://kuttabilla.top/mr.exe
 http://kvejo991.ddns.net:1604
+http://kx2fbuzk5xgciwx.icu/c2/c2/api/ip-sync/sync
 http://l7bcsnwc7nzr3uo.icu/api/iptj
 http://lBaNDUgZCFG.deepInspectiOnSYSTEM.oNLiNE/X111111
 http://labubu.anondns.net:1488/dong
@@ -1649,6 +1691,8 @@ http://myanmar-org-mail.com/cbm/action.php
 http://myxavpn.pro/oferta/
 http://n.data??[]
 http://n.ygg.yt:443
+http://n3wmlq0iyn29b01.icu/api
+http://n3wmlq0iyn29b01.icu/api/iptj
 http://n49.top
 http://n49.top/group.html
 http://n7b8t85zsg.com/ins711
@@ -1683,6 +1727,7 @@ http://negratomasa2026.online/dashboard2/recData.php
 http://neottdesign.com/4b47b643ac
 http://neottdesign.com/85f81154f0
 http://netml.shop/get?q=ivanti
+http://new.iafs5i.cn/api/ip-sync/sync
 http://newdcs.bkdomain.cn:9992
 http://newdcs.bkdomain.cn:9994
 http://newextensioninstallweb.com/2025
@@ -1700,6 +1745,8 @@ http://newtdsone.shop/jsrepo?rnd=
 http://nextgen1.net/carrier.broker.agreement.html.
 http://ngdance.fun/vote
 http://ngfjhrdtge-51083.portmap.host:51083
+http://ngrci.icu/beacon
+http://ngrci.icu/result
 http://niagentech.com/nt/fl5dd4b8c073.txt
 http://nip.sinaydove.com:80
 http://nitroca.biz:6782
@@ -1778,6 +1825,7 @@ http://pch.e-wl.com:9000/hook/pch
 http://pcstroretimmyfor4.com/abourcurrenttask/*
 http://pcstroretimmyfor4.com/mldkent
 http://pcstroretimmyfor4.com/tettabetta/*
+http://pdcore01.com/api
 http://pen0axt0u476duw.xyz
 http://pengajian.muliastudy.com/images/edu/u.php
 http://pepeairdrop01.com
@@ -1820,6 +1868,7 @@ http://psk1zim.abrdns.com/agentws
 http://pusykakimao.com:443
 http://putuartana.com/cleangpt
 http://q.startimes.me/
+http://q22l4e7zf0zabxh.icu/api/iptj
 http://qa-noas.powerium.net/getAd
 http://qbhelp.gmceltd.com/api/chat
 http://qbhelp.gmceltd.com/api/remote-scripts
@@ -1828,6 +1877,8 @@ http://qposhgames.com/
 http://qposhgames.com/set1.exe
 http://qposhgames.com/taskis.exe
 http://qposhgames.com/tasks.exe
+http://qrpmmq.cc/beacon
+http://qrpmmq.cc/result
 http://quickdocshare.com/DQ
 http://qzjfxy.fun
 http://r1.fmt-stream.com:443
@@ -2037,6 +2088,7 @@ http://storage3d.com/storage/2009.11
 http://storifyme.xyz/widgets/faz-5746000/widget/custom/8746?account=faz-5746000
 http://stryper.info/aa.js
 http://suckmydick.implantsity.pro:80
+http://sugarloom.top/api/ip-sync/sync
 http://suoguan.vip/
 http://superminecraft.net.br:3000/sex.sh
 http://suporte.ourinhos.sp.gov.br/files/a.exe
@@ -2186,7 +2238,10 @@ http://tz.ohtcm.com/jump/ov.js
 http://tz.suucx.com/jump/ov.js
 http://uawwydy3qas6ykv.xyz
 http://udlg.nl/tmp/
+http://ugzag.icu/beacon
+http://ugzag.icu/result
 http://ukrainian-queens.com/ref?src=
+http://uncopyrightable.icu/api/ip-sync/sync
 http://unicredit-tme.shop/
 http://union.macoms.la/jquery.min-3.6.8.js
 http://union.macoms.la/jquery.min-4.0.2.js
@@ -2254,6 +2309,7 @@ http://voedseltuinijplein.nl/composer.dat
 http://vpn.ltha.de:443?key=0000006149970f245e6cec43664bce203f2514b60a153e194f31e2b229a1339d
 http://vps-zap812595-1.zap-srv.com:3000/sex.sh
 http://vrgrt4t33.com/api/health
+http://vrgrt4t33.com/api/ip-sync/sync
 http://vrgrt4t33.com/log.html
 http://vtevens.icu/50w2ouvx.js
 http://vtevens.icu/x9bpnmck.js
@@ -2499,6 +2555,8 @@ http://zh-l-haixing.com/drooll/
 http://zhblz.com/zJ2w9x
 http://zhuangshi.pproxy.top/proxy
 http://zmodrelay.com/hub/trainers/
+http://zsnuv.icu/beacon
+http://zsnuv.icu/result
 http://ztvnhmhm4zj95w3.xyz
 https://0x0.st/8WBr.py
 https://0xrpc.io/sep
