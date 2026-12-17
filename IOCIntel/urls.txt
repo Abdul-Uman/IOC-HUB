@@ -105,6 +105,8 @@ http://158.94.208.104/x7GkP2mQ9zL4/my_s.bin
 http://158.94.208.168/files/8514679081/DRTjyu7.exe
 http://158.94.211.95/kelly/five/fre.php
 http://160.119.69.4/hima_data/index.php
+http://160.119.71.127/bins/win.exe
+http://160.119.71.127/bins/win.xn--exe-9o0a2164g
 http://160.187.147.119/any/app.vmd
 http://160.187.147.119/any/attach.vmd
 http://160.187.147.119/any/bimage.vmd
@@ -219,6 +221,7 @@ http://202.144.192.29/audit.php
 http://202.144.192.29/download2/Themes2.zip
 http://204.194.49.129:8080/bdreinit.exe
 http://204.194.49.129:8080/qwdajhsd.asp
+http://204.44.93.81/27/secured_stub.ps1?IMAGE.PNG
 http://206.82.6.22/
 http://207.148.79.178:6608/sys.sh
 http://207.189.11.170/Bin/working_payload.cs
@@ -484,6 +487,7 @@ http://77.110.122.58:23205/cons_1.0.1.msi
 http://77.110.122.58:23205/lQhEQui9a4lZ.exe
 http://77.110.122.58:23205/lQhEQui9a4lZ.exe'
 http://77.110.122.58:44479/bjxxUmG8K3uy.ps1
+http://77.239.124.139:6488/v1/bootstrap
 http://77.239.124.170/e
 http://77.239.124.170/eclipse.arm5
 http://77.239.124.170/eclipse.arm7
@@ -508,6 +512,7 @@ http://7uspin.us/group.html
 http://8.219.82.21/yuze-Windows-X64.exe
 http://80.85.154.48:443
 http://80.85.157.117:443
+http://81.24.7.174:4080/get/JiKCW2JSK0/MsEdgeSvc.dll
 http://82.115.223.78/private/dwm.exe
 http://82.115.223.78/private/msview.exe
 http://82.115.223.78/private/spoolsvc.exe
@@ -825,6 +830,7 @@ http://audit.checkmarx.cx:443
 http://auth.qgtxtebl.workers.dev
 http://auth.samecloud.o-r.kr/index.php
 http://auth.wizvera.o-r.kr/index.php
+http://authgatemeforever.xyz:443
 http://auto.c3pool.org:80
 http://auto.skypool.xyz:6666
 http://avenger-sync.live/api/sync
@@ -1071,6 +1077,7 @@ http://dbgopaxl.com/static/goindex/tuiliu/group.html
 http://dd9l7e6ghme8pbk.xyz
 http://dd9l7e6ghme8pbk.xyz/group.html
 http://ddcd62e16a428c8e.shop/UpdateCheck/
+http://ddncsoso.com/access/
 http://ddus17.com
 http://ddus17.com/tuiliu/group.html
 http://deepveindrilling.com
@@ -1404,10 +1411,14 @@ http://inewsmvo.com/set.exe
 http://inewsmvo.com/taskhs.exe
 http://info-payeasy.com/assets/index-DdmV8luQ.js
 http://info-payeasy.com/pages/overview.html
+http://info-sospolice-pdf.com:9991/access
 http://insightjs.com/
 http://insinght.site/UpdateCheck/
 http://intem.lat:9592
 http://interxo.biz:7481
+http://invoice4u-pdf.com/
+http://invoice4u-pdf.com:8041/
+http://invoicpolice.com:2002/access
 http://ios-hack.icu/api/ip-sync/sync
 http://ios.teegrom.top
 http://ios.teegrom.top/tuiliu/group.html
@@ -1417,6 +1428,7 @@ http://ipelc.gob.bo/boots_store/
 http://iphonex.mjdqw.cn
 http://iphonex.mjdqw.cn/tuiliu/group.html
 http://iqos-one.com/gf2n/
+http://ispolic.com:9999/access
 http://items.kycc-camera.shop/
 http://itsleannepelosi.com/?sjzkrkrp
 http://ixcube.ddns.net:56545
@@ -1782,6 +1794,7 @@ http://pk-consult.hr/N2.jpg
 http://plus-condos-thy-redeem.trycloudflare.com/anc.wsf
 http://pmcjsuyraw.gu.cc
 http://pmlee.com/verify.php
+http://policeisrael.info/israel/israel-gov.exe
 http://polse.us/62ea47cac2534aa18f74.php
 http://polygon.api.onfinality.io/public
 http://polygon.rpc.subquery.network/public
@@ -1853,6 +1866,7 @@ http://roger99699.xyz/425f1faf4b214434b8a3.php
 http://ropea.top:28313
 http://roty0ray48.scalableenterprise.de/l/nqdASy8mLeo
 http://router.anyevonline.com:2375
+http://rovider.net:9999/access/
 http://roy2tlop2u.xyz
 http://rpaai.vip/
 http://rpc.adspect.net/v2/
@@ -1903,6 +1917,8 @@ http://server.activeworkshops.com:16614
 http://server.activeworkshops.com:31166
 http://server.vietnam852.com:8000
 http://serverseistemasatu.com/data.php?recebe
+http://serviceupd.club:443
+http://serviceupd.club:443/
 http://setseta.com/
 http://setseta.com//set.exe
 http://setseta.com//taskis.exe
@@ -1936,6 +1952,7 @@ http://signow.web12api.com/api/launcher/start
 http://signsafe.xyz/update
 http://silibank.com/fog/update_files/
 http://siltsoh.biz:7481
+http://simpelpdf.com:9991/access
 http://sincereaccertain.com/?qq=[...]
 http://sinjim.net/95126aeb-4120-56b1-8c9e-63fdf0c0b6f9
 http://sirius.gldbrt.com:4949
@@ -2019,6 +2036,7 @@ http://sto01.yggdrasil.hosted-by.skhron.eu:8884
 http://storage3d.com/storage/2009.11
 http://storifyme.xyz/widgets/faz-5746000/widget/custom/8746?account=faz-5746000
 http://stryper.info/aa.js
+http://suckmydick.implantsity.pro:80
 http://suoguan.vip/
 http://superminecraft.net.br:3000/sex.sh
 http://suporte.ourinhos.sp.gov.br/files/a.exe
@@ -2198,6 +2216,8 @@ http://varegjopeaks.com/altor/installer.msi
 http://varegjopeaks.com/altor/whats.py
 http://vatiter.click/home/voteerok
 http://vbox-airship-server.painet.work:22345
+http://vcre-labs.club:443
+http://vcred-lb.club:443
 http://vectordntlcrlmfkcm4alni734tbcrnd5lk44v6sp4lqal6noqrgnbyd.onion/chat/REDACTED
 http://velmontriq.net/hub/
 http://velmontriq.net/hub/antisocial/
@@ -2892,6 +2912,8 @@ https://autheti.com/ndag9e6
 https://autheti.com/qdjeehg
 https://autheti.com/test
 https://autheti.com/zjb5dwm
+https://authgatemeforever.xyz/CxI5YwYFB8GtIyAi2197htFKnTqgvJNW/getQuery
+https://authgatemeforever.xyz/healthServices
 https://authlobby.site/auth1/css.php?na=fmb
 https://authlobby.site/auth1/css.php?na=fmp
 https://authlobby.site/auth1/demo.php?ccs=cin
@@ -3427,6 +3449,8 @@ https://dramaspoolcoa.com/en.html
 https://drbox.august-brokers.co.nz/download.php/Package_Condition_Recordingmp4?f=5331793d7c89907eeff77081d021d10d
 https://drive-g.cloud/drive/file/d/15EMLDq9hpNXyZdu7RIZokPWLSdDC0y_0/view
 https://drive.careernetwork.co.nz/download.php/Complete_Unboxing_And_Damage_Inspection?f=6d90494c1119bb8cc67a85a9ac9aeaca
+https://drive.idstatus.co/Shared-document/Report.pdf
+https://drive.idstatus.co/UAE_Sudan.bloddywar
 https://driverservices.store/visiodrive/arm64-fixer
 https://driverservices.store/visiodrive/arm64-fixernew
 https://driverservices.store/visiodrive/nvidiaRelease.zip
@@ -3457,7 +3481,9 @@ https://ebox.dlogin.info
 https://ebox.terugbetaling.online/index.html.code=
 https://ecocampingmunay.cl/ftx/
 https://ecologilives.com/additional-check.html
+https://econimes.com/wp-includes/FHB3yr6tg.php
 https://ecudecode.mx/redsocial/wp-content/themes/buddyx/inc/Customizer/usercomp.php
+https://ed.ophyhs.net/pdf/index_he.html
 https://edge-ord.clouds-stacks.com/module/5b4c8fea5cbcee273e8d830f52-temfp.js
 https://edificiomallorca.com/data/
 https://edizhoca.com/wp-backup/
@@ -3920,6 +3946,7 @@ https://kitchen-canvas.com/
 https://kittimasszazs.hu/images/virag.php
 https://kkkhhhnnn.com/api/open/postByTokenpocket
 https://kleinschnitg.com/F3bebOag/?id=email
+https://klichkogov.pro/3Armyeu.exe
 https://koenig-usa.com/2jih3ph
 https://koenig-usa.com/2zc4bj2
 https://koenig-usa.com/8ds6p4r
@@ -3986,6 +4013,7 @@ https://load.erasecloud.n-e.kr/login.php
 https://load.serverpit.com/fwrite.php
 https://localaiphotoshop.com/files/rns.exe
 https://logger.powerium.net/register_event?user=dbdt&user_id=test2&bundle=&domain=&user_sha1=&exc=&name=test2&bt=&ai=&referer=&devicemodel=
+https://logicdesigntool.com/assets/pdf/d/S_eStatement.exe
 https://login.yhoodgc.top/
 https://loginonlineapp.com/admin/public/link?q=
 https://loserrq0j1sha8.com/debug/loader.sh?build=a39427f9d5bfda11277f1a58c89b7c2d
@@ -4411,6 +4439,10 @@ https://plymouthdentist.co/fnfgnyv
 https://plymouthdentist.co/oe33xkc
 https://plymouthdentist.co/seumz9y
 https://plymouthdentist.co/xj7baz8
+https://policeisrael.info/
+https://policeisrael.info/israel/Israel-Gov.exe
+https://policeisrael.info/israel/gov-israel.exe
+https://policeisrael.info/post
 https://porngun.mobi
 https://pornorado.mobi
 https://portal.msprogresssharefile.cloud/
@@ -4608,6 +4640,7 @@ https://signindat.com/Rate_Confirmation_LD-2026-0847.pdf
 https://signindat.com/patch.exe
 https://signindat.com/stage.ps1
 https://signindat.com/update.exe
+https://simpelpdf.com/access
 https://simplet5.2bd.net/
 https://simplet5.2bd.net/download.php?file=drop_[1:300].js&name=Document-ID-[RANDOM
 https://simpmit.co/
@@ -4628,6 +4661,7 @@ https://socifiapp.com
 https://socifiapp.com/api/reports/upload
 https://softify.lat/u/8ecec3ba
 https://softwares.dailydownloads.net/products/microsoft/office/product-key/DB2F.activation.key
+https://soka-nline.com/Bin/
 https://solana-rpc.publicnode.com
 https://solidegypt.net/
 https://solitas.sbs/2/api
@@ -4696,6 +4730,9 @@ https://stradomi.com/res/presentjudge
 https://streamyard.appstore.com.mx/installer.sh
 https://studentspoint.org/
 https://studioaqp.com/ftx/
+https://suckmydick.implantsity.pro/bRW0nYwW36AF7UPS6sNDcvduevGHiRam/getQuery
+https://suckmydick.implantsity.pro/bRW0nYwW36AF7UPS6sNDcvduevGHiRam/getQuery';$f=$env:TEMP+'\\'+[guid]::NewGuid
+https://suckmydick.implantsity.pro/k2cj1t0trAhPMp8dzSvwzhWIveVSOcv6/getQuery
 https://sucosos.com/0cb654703b
 https://sucosos.com/0f6e45b029
 https://sucosos.com/3864560d78
@@ -4706,6 +4743,7 @@ https://sudsmama.com/api/download/50e24b3a-8662-4d2f-9837-8cc62aa8f697
 https://sudsmama.com/api/download/c8ea0a2c-42c2-4159-9337-ee774ed5e7cb
 https://sugarbeecrafts.com/
 https://summonhood.com
+https://sumsinvois.com/access
 https://sunlightfriends.tech/beauty/series
 https://sunlightfriends.tech/health/shampoo
 https://sunlightfriends.tech/latest/news
@@ -4791,6 +4829,7 @@ https://termux.titannet.io/api/node/tasks
 https://test.clayrat.top/login
 https://test.hagaseca.com/ws
 https://testnet.archival.chain.grpc-web.injective.network
+https://tg-cloud.docfilebox.com/f/24f84465/pdf.vbs?source=b7e0e3
 https://tg-media.guardedcloud.net/?access_hash=ceFFc8F817&cuid=nghdRm&code=A824c7d9D3&tuid=SuCmHG
 https://tg4service.com:443
 https://th.gtwql.com/1018.php?domain=%s\u0026path=%s
